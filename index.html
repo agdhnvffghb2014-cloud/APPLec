@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nutri-Sweet | Home</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">NUTRI-SWEET</div>
+        <nav>
+            <ul class="nav-links" id="nav_links">
+                <li><a href="login.html">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+            </ul>
+            <ul id="user_info_block" style="display:none;">
+                <li>Welcome, <span id="user_name_display" style="font-weight:bold; color:var(--main-color)"></span></li>
+                <li><a href="cart.html"><i class="fas fa-shopping-cart"></i> <span id="badge">0</span></a></li>
+                <li><a href="favorites.html"><i class="fas fa-heart"></i></a></li>
+                <li><a href="#" id="logout_btn" style="color:red">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="products-grid" id="products_container">
+        </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
